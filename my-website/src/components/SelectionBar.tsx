@@ -1,20 +1,21 @@
+import { Link } from "react-router-dom";
 import Fluttershy from "../assets/Fluttershy.jpeg";
 import "../css/SelectionBar.css";
 export default function SelectionBar() {
   return (
     <div className="selection-bar">
-      <a className="nav-link" href="sobre">
+      <Link className="nav-link" to="/sobre">
         <img className="nav-icon" src={Fluttershy} alt="Fluttershy" />
         <p>Sobre</p>
-      </a>
-      <a className="nav-link" href="iphones">
+      </Link>
+      <Link className="nav-link" to="/iphones">
         <img className="nav-icon" src={Fluttershy} alt="iPhones" />
         <p>iPhones</p>
-      </a>
-      <a className="nav-link social-media" href="social">
+      </Link>
+      <Link className="nav-link social-media" to="/social">
         <img className="nav-icon" src={Fluttershy} alt="iPhones" />
         <p>Social</p>
-      </a>
+      </Link>
     </div>
   );
 }
