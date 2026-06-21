@@ -25,6 +25,27 @@
   @media (max-width: 1024px) {
     font-size: 16px;
   }
+  ul {
+  list-style-type: none;
+  padding: 0; /* Remove o recuo padrão */
+  margin: 0;  /* Remove a margem padrão */
+}
+.normal-button{
+    border-radius: 20px;
+    box-shadow: 0 0 30px #c830cd94;
+    border: 5px solid #fcc5e8;
+    background-color: var(--bg);
+    font-family: 'Nunito';
+    font-weight: 100;
+    font-size: 21px;
+    color: var(--text);
+}
+
+.normal-button:hover {
+    background-color: var(--accent-bg);
+    transform: translateY(-2px);
+}
+
 }
 
 #root {
