@@ -1,5 +1,5 @@
 import "../css/Home.css";
-import Fluttershy from "../assets/Fluttershy.jpeg";
+import Fluttershy from "../assets/Home/Fluttershy.jpeg";
 import SelectionBar from "../components/SelectionBar";
 
 export default function Home() {
@@ -12,5 +12,3 @@ export default function Home() {
     </div>
   );
 }
-
-
