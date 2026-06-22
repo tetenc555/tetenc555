@@ -1,5 +1,5 @@
 import BackButton from "../components/BackButton";
-import Twilight from "../assets/About/Twilight.jpeg";
+import Twilight from "../assets/About/twilight.jpeg";
 import Twilight2 from "../assets/About/twilight2.jpeg";
 import "../css/About.css";
 import { Link } from "react-router-dom";
